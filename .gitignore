@@ -1,0 +1,9 @@
+.venv/
+.env
+*.sqlite*
+*.db
+node_modules/
+__pycache__/
+*.log
+product_manuals/*.pdf
+!product_manuals/Practice-Speaker.pdf
